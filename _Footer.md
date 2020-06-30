@@ -1,3 +1,4 @@
 |Group|Pages|
 |:---:         |:---:               |
-| Documentation| [Home](Home) - [Quickstart Guide](Quickstart-Guide) |
+| Links | [Home](Home) - [Quickstart Guide](Quickstart-Guide) |
+| Usage | [Compilation](Compiling-the-RayTracer) |
